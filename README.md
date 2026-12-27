@@ -2,6 +2,11 @@
 
 A REST API built with **Express, TypeScript, PostgreSQL (Docker), Prisma, Zod, bcryptjs, JWT, and Jest/Supertest** where customers post event requests and pros accept them.
 
+## Live Deployment (Render)
+
+* **Base URL:** `https://events-request-api.onrender.com`
+* **Health Check:** [https://events-request-api.onrender.com/health](https://events-request-api.onrender.com/health)
+* **Note:** Hosted on Render's free tier—the first request after 15 minutes of inactivity may take 30–50 seconds to wake up.
 ## Quick Start (3 Commands with Docker)
 
 > Prerequisites: Docker Desktop, Node.js, and `pnpm`.
@@ -71,5 +76,5 @@ Every error returns:
 ## Documentation & API Client
 
 * **OpenAPI Spec:** `docs/openapi.yaml`
-* **Bruno Collection:** `bruno/` (open folder in Bruno and select the `Local` environment)
+* **Bruno Collection:** `bruno/` (open folder in Bruno and select the `Local` or `Render` environment)
 * **AI Log & Reflection:** `docs/ai-logs/bhavya.md`
