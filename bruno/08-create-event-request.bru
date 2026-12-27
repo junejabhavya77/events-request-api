@@ -1,0 +1,29 @@
+meta {
+  name: 08 - Create Event Request (CUSTOMER)
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/event-requests
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{customerToken}}
+}
+
+body:json {
+  {
+    "title": "Birthday Party Photography",
+    "description": "Need a photographer for a 3-hour evening celebration",
+    "service": "Photography",
+    "city": "Surat",
+    "eventDate": "2027-02-15T18:00:00.000Z"
+  }
+}
+
+vars:post-response {
+  eventRequestId: res.body.data.id
+}

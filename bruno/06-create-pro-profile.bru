@@ -1,0 +1,23 @@
+meta {
+  name: 06 - Create Pro Profile (PRO)
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/pros
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{pro1Token}}
+}
+
+body:json {
+  {
+    "services": ["Photography", "Videography"],
+    "hourlyRate": 1500,
+    "city": "Surat"
+  }
+}

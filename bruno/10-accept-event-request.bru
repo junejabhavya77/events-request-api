@@ -1,0 +1,15 @@
+meta {
+  name: 10 - Accept Event Request (Pro 1 -> 200)
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/event-requests/{{eventRequestId}}/accept
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{pro1Token}}
+}

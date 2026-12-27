@@ -1,0 +1,22 @@
+meta {
+  name: 05 - Login Customer
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/auth/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "email": "customer.demo@example.com",
+    "password": "secret123"
+  }
+}
+
+vars:post-response {
+  customerToken: res.body.token
+}

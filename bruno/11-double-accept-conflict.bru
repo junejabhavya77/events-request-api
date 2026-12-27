@@ -1,0 +1,15 @@
+meta {
+  name: 11 - Double Accept (Pro 2 -> 409 Conflict)
+  type: http
+  seq: 11
+}
+
+post {
+  url: {{baseUrl}}/event-requests/{{eventRequestId}}/accept
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{pro2Token}}
+}

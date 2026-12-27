@@ -1,0 +1,24 @@
+meta {
+  name: 03 - Signup Pro 1
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/auth/signup
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "email": "pro1.demo@example.com",
+    "password": "secret123",
+    "name": "Bob Photographer",
+    "role": "PRO"
+  }
+}
+
+vars:post-response {
+  pro1Token: res.body.token
+}
